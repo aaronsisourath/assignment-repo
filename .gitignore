@@ -1,0 +1,21 @@
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+*.env
+
+# MacOS system files
+.DS_Store
+
+# Logs
+*.log
+
+# Optional: data files if you don't want them in Git
+# data/
