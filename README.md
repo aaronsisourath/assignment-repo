@@ -14,11 +14,19 @@ The notebook demonstrates data loading, cleaning, analysis, and visualization of
 
 ## How to Run the Notebook
 
-1. **Clone the repository:**
+1. Clone the repository:
 
-```bash
+bash
 git clone https://github.com/aaronsisourath/assignment-repo.git
 cd assignment-repo
+
+2. Install required Python packages (if needed):
+pip install pandas matplotlib seaborn jupyter
+
+3. Launch Jupyter Notebook:
+jupyter notebook
+
+4. Open notebooks/analysis.ipynb and run all cells to reproduce the analysis.
 
 This README now:  
 
