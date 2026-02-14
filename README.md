@@ -15,7 +15,6 @@ The notebook demonstrates data loading, cleaning, analysis, and visualization of
 ## How to Run the Notebook
 
 1. Clone the repository:
-
 bash
 git clone https://github.com/aaronsisourath/assignment-repo.git
 cd assignment-repo
