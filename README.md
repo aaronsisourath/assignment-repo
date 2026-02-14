@@ -10,12 +10,7 @@ This repository contains the work for Assignment 1, Part B, where we analyze the
 The notebook demonstrates data loading, cleaning, analysis, and visualization of trends in the Netflix catalog.  
 
 
----
-
 ## Repository Structure
-
-
----
 
 ## How to Run the Notebook
 
@@ -25,9 +20,6 @@ The notebook demonstrates data loading, cleaning, analysis, and visualization of
 git clone https://github.com/aaronsisourath/assignment-repo.git
 cd assignment-repo
 
-
----
-
 This README now:  
 
 - Explains the **purpose of the project**  
@@ -35,5 +27,3 @@ This README now:
 - Summarizes **key findings**  
 - Mentions **data cleaning and visualizations**  
 - Notes the `.gitignore` usage  
-
----
